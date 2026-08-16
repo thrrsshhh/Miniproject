@@ -1,0 +1,29 @@
+.companies {
+  padding: 20px 7%;
+  margin: 0;
+  background-color: white;
+  text-align: center;
+}
+
+.companies-title {
+  color: #899596;
+  font-size: 14px;
+  margin: 0 0 15px;
+  padding: 0;
+}
+
+.company-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0;
+}
+
+.company-list span {
+  color: #727c7d;
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1;
+}
